@@ -29,6 +29,8 @@
 >
 > This repository is released under the [MIT Licence](LICENSE). See the licence for the full terms.
 
+**Live demo:** <https://govuk-frontend-example-ruby-wktjy6gueq-nw.a.run.app/>
+
 **Ruby + Rails** specialised line: server-rendered HTML with **[GOV.UK Frontend](https://frontend.design-system.service.gov.uk/)** as the only UI component library — **no** React/Vue/Angular/Svelte. Official fixtures enable **100% HTML parity** testing of Ruby/ViewComponent output. Component HTML is generated **natively in Ruby** (never Nunjucks/Node at request time).
 
 **Implementation language: Ruby / Rails 8** — see [`docs/tech-stack.md`](docs/tech-stack.md).
